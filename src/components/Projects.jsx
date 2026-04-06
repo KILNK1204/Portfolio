@@ -37,6 +37,15 @@ const Projects = () => {
                             technologies: ["Python", "Graph Algorithms", "Optimization", "Data Analysis"],
                             image: "/assets/route.webp",
                             link: "https://github.com/KILNK1204/Optimization-of-Walking-Routes-for-Tourists-in-Downtown-Toronto-Using-Genetic-Algorithms"
+                        },
+                        {
+                            id: 5,
+                            title: "Baldur's Gate 3 Quest Tracker",
+                            description:
+                                "Full-stack web app for tracking BG3 quest progress across multiple characters and save files, featuring quest dependency visualization, conflict detection, AI-powered guidance via Google Gemini, and cloud export/import with AWS S3.",
+                            technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "AWS S3", "Google Gemini"],
+                            image: "/assets/bg3.png",
+                            link: "https://baldur-s-gate-3-quest-tracker.vercel.app/"
                         }
                     ]
 
