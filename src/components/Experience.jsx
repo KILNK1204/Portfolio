@@ -4,7 +4,7 @@ const Experience = () => {
     const experiences = [
         {
             id: 1,
-            role: "Lead Mobile Developer",
+            role: "Mobile Developer Intern",
             company: "Superstars",
             duration: "09/2025 - Present",
             description:
