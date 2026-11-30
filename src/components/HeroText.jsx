@@ -30,7 +30,7 @@ const HeroText = () => {
                         <span className='absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75' />
                         <span className='relative inline-flex h-1.5 w-1.5 rounded-full bg-accent' />
                     </span>
-                    Available
+                    Open to work
                 </span>
                 <span className='inline-flex items-center gap-1 text-neutral-400'>
                     <MapPinIcon size={12} /> Toronto, Canada
@@ -55,7 +55,7 @@ const HeroText = () => {
             <motion.p variants={item} className='mt-8 max-w-xl mx-auto md:mx-0 text-base md:text-lg text-neutral-400 leading-relaxed text-pretty'>
                 Full-stack & mobile engineer working across <span className='text-neutral-200'>Flutter</span>,{' '}
                 <span className='text-neutral-200'>React</span> and <span className='text-neutral-200'>applied AI</span>.
-                Currently a Mobile Developer Intern at Superstars and M.Eng student at the University of Toronto.
+                M.Eng graduate from the University of Toronto, currently a Mobile Developer Intern at Superstars and open to full-time roles.
             </motion.p>
 
             <motion.div variants={item} className='mt-10 flex flex-wrap items-center justify-center md:justify-start gap-3'>

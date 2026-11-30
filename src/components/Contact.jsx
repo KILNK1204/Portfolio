@@ -51,8 +51,8 @@ const Contact = () => {
                                 Let's build something <span className="text-gradient">together.</span>
                             </h2>
                             <p className="subtext mt-5 max-w-md">
-                                Have a project in mind or want to discuss collaboration opportunities?
-                                I'd love to hear from you — I typically reply within 24 hours.
+                                I'm open to full-time roles in mobile, full-stack, and AI engineering.
+                                Have an opportunity or a project in mind? I typically reply within 24 hours.
                             </p>
 
                             <div className="mt-10 space-y-2 lg:mt-auto lg:pt-10">

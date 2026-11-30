@@ -9,7 +9,7 @@ const stats = [
 
 const facts = [
     { label: "Based in", value: "Toronto, Canada" },
-    { label: "Studying", value: "M.Eng ECE · U of T" },
+    { label: "Education", value: "M.Eng ECE · U of T" },
     { label: "Focus", value: "Mobile · Web · AI" },
 ]
 
@@ -50,8 +50,8 @@ const About = () => {
                         <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-accent/10 blur-3xl" />
                         <p className="relative text-lg md:text-xl leading-relaxed text-neutral-200 text-pretty">
                             I'm a software engineer with a background in mobile development, full-stack
-                            systems, and applied AI, currently pursuing a Master of Engineering in
-                            Electrical and Computer Engineering at the University of Toronto.
+                            systems, and applied AI, holding a Master of Engineering in Electrical and
+                            Computer Engineering from the University of Toronto.
                         </p>
                         <p className="relative mt-6 leading-relaxed text-neutral-400 text-pretty">
                             I enjoy building scalable products that combine strong engineering foundations with
@@ -89,6 +89,9 @@ const About = () => {
                         </p>
                         <p className="mt-4 text-xl font-medium text-white">Mobile Developer Intern</p>
                         <p className="mt-1 text-neutral-400">at Superstars · since 09/2025</p>
+                        <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs text-accent">
+                            Open to full-time roles
+                        </p>
                     </motion.div>
 
                     {/* Focus areas */}
