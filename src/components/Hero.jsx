@@ -1,42 +1,55 @@
 import HeroText from "./HeroText"
 import HeroPhoto from "./HeroPhoto"
-import BubbleBackgroundAnimated from "./BubbleBackgroundAnimated"
+import HeroBackground from "./HeroBackground"
 import { motion } from "motion/react"
+
+const stack = [
+    "Flutter", "Dart", "React", "Next.js", "TypeScript", "Node.js", "Spring Boot",
+    "Python", "PyTorch", "TensorFlow", "PostgreSQL", "Firebase", "Docker", "AWS",
+]
 
 const Hero = () => {
     return (
-        <section id="home" className="relative min-h-screen overflow-hidden">
-            <BubbleBackgroundAnimated className="absolute inset-0" interactive>
-                <div className="relative z-10 min-h-screen flex flex-col">
-                    {/* Main content — vertically centered */}
-                    <div className="flex-1 flex items-center">
-                        <div className="w-full max-w-[90rem] mx-auto px-8 sm:px-12 lg:px-20 flex flex-col md:flex-row items-center justify-between gap-10">
-                            <HeroText />
-                            <HeroPhoto />
-                        </div>
-                    </div>
+        <section id="home" className="relative min-h-screen overflow-hidden flex flex-col">
+            <HeroBackground />
 
-                    {/* Scroll indicator */}
-                    <motion.div
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        transition={{ delay: 2.8, duration: 1 }}
-                        className="flex justify-center pb-8"
-                    >
-                        <a href="#about" className="flex flex-col items-center gap-2 text-neutral-500 hover:text-neutral-300 transition-colors">
-                            <span className="text-xs font-medium tracking-widest uppercase">Scroll</span>
-                            <motion.div
-                                animate={{ y: [0, 8, 0] }}
-                                transition={{ duration: 1.8, ease: "easeInOut", repeat: Infinity }}
-                            >
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                    <polyline points="6 9 12 15 18 9" />
-                                </svg>
-                            </motion.div>
-                        </a>
-                    </motion.div>
+            {/* Main content — vertically centered */}
+            <div className="relative z-10 flex-1 flex items-center pt-32 pb-16 md:pt-28">
+                <div className="container-x flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
+                    <HeroText />
+                    <HeroPhoto />
                 </div>
-            </BubbleBackgroundAnimated>
+            </div>
+
+            {/* Tech stack marquee */}
+            <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 1.6, duration: 1 }}
+                className="relative z-10 border-y border-white/[0.06] bg-white/[0.015] py-5"
+            >
+                <div className="container-x flex items-center gap-8">
+                    <p className="hidden lg:block shrink-0 font-mono text-xs uppercase tracking-[0.2em] text-neutral-500">
+                        Tech I work with
+                    </p>
+                    <div className="flex overflow-hidden mask-fade-x [--gap:3rem] gap-[var(--gap)]">
+                        {[0, 1].map((copy) => (
+                            <ul
+                                key={copy}
+                                aria-hidden={copy === 1}
+                                className="flex shrink-0 items-center gap-[var(--gap)] animate-marquee"
+                            >
+                                {stack.map((tech) => (
+                                    <li key={tech} className="flex items-center gap-3 whitespace-nowrap text-sm text-neutral-400">
+                                        <span className="h-1 w-1 rounded-full bg-accent/60" />
+                                        {tech}
+                                    </li>
+                                ))}
+                            </ul>
+                        ))}
+                    </div>
+                </div>
+            </motion.div>
         </section>
     )
 }
